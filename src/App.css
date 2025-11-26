@@ -1,0 +1,14 @@
+
+/* small app overrides */
+.main-cta{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.searchbar{
+  background:var(--glass);
+  border:1px solid rgba(255,255,255,0.03);
+  padding:10px 12px;
+  border-radius:10px;
+  color:var(--muted);
+}
